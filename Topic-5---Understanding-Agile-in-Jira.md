@@ -1,24 +1,23 @@
-# Agile Roles in Jira
+# Agile Project Management in Jira
 
 ## Overview
-In Jira's Agile projects, team roles are divided into leaders and team members. This distinction clarifies responsibilities and helps prevent confusion.
+Agile project management in Jira helps teams deliver value iteratively and efficiently. By supporting both Scrum and Kanban frameworks, Jira enables flexible workflows tailored to different team needs.
 
-## What is the Role of Leaders and Team Members?
-* Leaders (e.g., Scrum Masters, Product Owners): They set the direction of the project and support the team in working efficiently. Their main responsibilities include removing obstacles, coordinating with stakeholders, and managing the product backlog.
-* Team Members (e.g., developers, testers): They are responsible for executing tasks and collaborating to achieve sprint goals. As a self-organizing team, they also manage task distribution and track progress.
+## What is Agile Project Management?
+Agile is a methodology focused on iterative development, collaboration, and responsiveness to change. It breaks work into manageable units, promotes continuous feedback, and empowers teams to self-organize. Jira Software provides tools to implement Agile practices through boards, backlogs, and sprints.
 
-## Why Use Role Differentiation?
-* Clarifies team responsibilities and prevents confusion
-* Enables efficient decision-making and progress management
-* Balances team autonomy with leadership support
+## Why Use Agile in Jira?
+* Enhances team collaboration and transparency
+* Supports adaptive planning and continuous delivery
+* Provides visual tools for tracking progress and managing workloads
 
 ## Key Components
-- **Component 1:** [Description]
-- **Component 2:** [Description]
-- **Component 3:** [Description]
+- **Sprints:** Time-boxed iterations (typically 1–4 weeks) used in Scrum to deliver incremental value.
+- **Backlogs:** Ordered lists of tasks or user stories that feed into sprints or Kanban boards.
+- **Boards:** Visual representations of work status. Scrum boards track sprint progress; Kanban boards show continuous flow.
 
 ## How It Works
-[Explanation with diagram if needed]
+Agile teams in Jira use boards to manage their work. Scrum teams plan sprints from the backlog, track progress on the board, and review outcomes in retrospectives. Kanban teams manage work-in-progress limits and optimize flow without fixed iterations.
 
 ## Example
 [Real-world example]
