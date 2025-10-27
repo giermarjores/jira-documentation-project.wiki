@@ -20,7 +20,13 @@ Agile is a methodology focused on iterative development, collaboration, and resp
 Agile teams in Jira use boards to manage their work. Scrum teams plan sprints from the backlog, track progress on the board, and review outcomes in retrospectives. Kanban teams manage work-in-progress limits and optimize flow without fixed iterations.
 
 ## Example
-[Real-world example]
+A software development team uses Scrum in Jira to plan two-week sprints. The product owner prioritizes the backlog, and the team selects items for the sprint. Tasks move across the board as work progresses. Meanwhile, a support team uses Kanban to manage incoming tickets, ensuring quick turnaround without sprint planning.
+
+Scrum Board in Jira:
+<img width="1322" height="1049" alt="Scrum Board in Jira" src="https://github.com/user-attachments/assets/cdd55aea-e8aa-48ae-b793-5f2e95178872" />
+
+Kanban Board in Jira:
+<img width="1322" height="1049" alt="Kanban Board in Jira" src="https://github.com/user-attachments/assets/fdb16fc9-75aa-4f24-ad09-363166d6a986" />
 
 ## Related Topics
 - [Link to related concept]
