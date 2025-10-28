@@ -22,16 +22,19 @@ Agile teams in Jira use boards to manage their work. Scrum teams plan sprints fr
 ## Example
 A software development team uses Scrum in Jira to plan two-week sprints. The product owner prioritizes the backlog, and the team selects items for the sprint. Tasks move across the board as work progresses. Meanwhile, a support team uses Kanban to manage incoming tickets, ensuring quick turnaround without sprint planning.
 
-Scrum Board in Jira:
-<img width="1322" height="1049" alt="Scrum Board in Jira" src="https://github.com/user-attachments/assets/cdd55aea-e8aa-48ae-b793-5f2e95178872" />
+<img width="222" height="226" alt="Scrum vs Kanban in Jira" src="https://github.com/user-attachments/assets/ceede356-181c-43e3-8b0a-b38dc9894a9b" />   
 
-Kanban Board in Jira:
-<img width="1322" height="1049" alt="Kanban Board in Jira" src="https://github.com/user-attachments/assets/fdb16fc9-75aa-4f24-ad09-363166d6a986" />
+<img width="548" height="247" alt="Scrum vs Kanban Screenshot" src="https://github.com/user-attachments/assets/118fd661-3c61-489c-8c8c-21f352d219b5" />
+
+
+
+
 
 ## Related Topics
-- [Link to related concept]
-- [Link to related task]
-- [Link to related reference]
+- [Topic 2: Key Concepts and Terminology]
+- [Topic 14: Setting Up a Scrum Project]
+- [Topic 15: Setting Up a Kanban Project]
+- [Topic 17: Managing Sprints]
 
 ---
 **Topic Type:** Concept  
