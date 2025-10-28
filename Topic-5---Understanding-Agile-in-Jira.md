@@ -1,49 +1,57 @@
 # Agile Project Management in Jira
 
 ## Overview
-Agile project management in Jira helps teams deliver value iteratively and efficiently. By supporting both Scrum and Kanban frameworks, Jira enables flexible workflows tailored to different team needs.
+Agile project management in Jira helps you deliver value step by step, instead of waiting until the very end of a project. By supporting both Scrum and Kanban, Jira gives you flexible workflows that adapt to your team’s needs. Whether you want structured sprints or continuous flow, Jira provides the tools to plan, track, and improve your work.
 
 ## What is Agile Project Management?
-Agile is a methodology focused on iterative development, collaboration, and responsiveness to change. It breaks work into manageable units, promotes continuous feedback, and empowers teams to self-organize. Jira Software provides tools to implement Agile practices through boards, backlogs, and sprints.
+Agile project management is a way of organizing work so that teams can respond quickly to change and deliver results often. Instead of creating one large plan and following it rigidly, Agile encourages you to break work into smaller pieces, deliver them in short cycles, and gather feedback along the way.
+For beginners, think of Agile as a mindset rather than just a process. The key ideas are:
+* Iterative development: You deliver small, usable parts of a product regularly.
+* Collaboration: You work closely with your team and stakeholders.
+* Adaptability: You adjust plans when priorities or conditions change.
+* Transparency: Everyone can see what is being worked on and what is next.
 
-## How do I decide between Scrum and Kanban in Jira?
-When managing projects in Jira, selecting the right Agile framework depends on your team's workflow, goals, and structure. Jira supports both Scrum and Kanban, offering flexible tools to match your preferred style of work. Scrum is an Agile framework designed for teams that work in time-boxed iterations called sprints (typically 1–4 weeks). It emphasizes planning, commitment, and regular review. Kanban is a flow-based Agile method focused on continuous delivery and work-in-progress (WIP) limits. It’s flexible and doesn’t require fixed-length iterations.
+Agile is different from traditional project management, where you might spend months planning before any work is delivered. In Agile, you start small, learn quickly, and improve as you go. This makes it easier to handle uncertainty and changing requirements.
+Jira Software supports Agile by giving you:
+- Boards to visualize work
+- Backlogs to organize and prioritize issues
+- Sprints to plan and deliver in time-boxed cycles
+With these tools, you can apply Agile principles in a practical way, even if your team is new to the methodology.
+
+
+## How Do You Decide Between Scrum and Kanban in Jira?
+Your choice depends on your team’s workflow, goals, and structure. Jira supports both frameworks with flexible tools.
+* **Scrum** is for teams that work in time-boxed sprints (1–4 weeks). It emphasizes planning, commitment, and regular review.
+* **Kanban** is for teams that need continuous delivery. It uses work-in-progress (WIP) limits and does not require fixed-length sprints
 
 <img width="222" height="226" alt="Scrum vs Kanban in Jira" src="https://github.com/user-attachments/assets/1f4c3b06-1857-4698-b158-cccc1a99fc61" />
 
 ## Scrum in Jira
-* Scrum Boards: Visualize sprint progress with columns like "To Do," "In Progress," and "Done."
-* Backlogs: Prioritize and manage tasks before assigning them to sprints.
-* Sprint Planning Tools: Select issues for each sprint and track velocity.
-* Reports: Use burndown charts and sprint reports to analyze performance.
-<img width="302" height="266" alt="Screenshot_Scrum Board" src="https://github.com/user-attachments/assets/dfc74997-51a3-413a-a6ea-99a1347402f4" />
+* **Scrum Boards**: Visualize sprint progress with columns like To Do, In Progress, and Done.
+* **Backlogs**: Prioritize and manage issues before adding them to a sprint.
+* **Sprint Planning Tools**: Select issues for each sprint and track velocity.
+* **Reports**: Use burndown charts and sprint reports to measure progress.
 
-Scrum is ideal for teams that deliver incremental value and benefit from structured cycles and regular retrospectives.
+<img width="460" height="340" alt="Screenshot_Scrum Board (focused)" src="https://github.com/user-attachments/assets/919380d4-71fe-42fb-83d2-d7ed6b7da638" />
+
+Scrum works best if you deliver incremental value and benefit from structured cycles and retrospectives.
 
 ## Kanban in Jira
-* Kanban Boards: Track tasks as they move through stages like "Backlog," "Selected for Development," and "Done."
-* WIP Limits: Control how many tasks are in progress to avoid overload.
-* Cycle Time Reports: Measure how long tasks take from start to finish.
-* No Sprint Planning Required: Tasks are pulled as capacity allows.
-<img width="305" height="266" alt="Screenshot_Kanban Board" src="https://github.com/user-attachments/assets/02bee6db-297d-4fde-a81b-3eec5b63a0d7" />
+* **Kanban Boards**: Track issues as they move through stages like Backlog, Selected for Development, and Done.
+* **WIP Limits**: Control how many issues are in progress at once.
+* **Cycle Time Reports**: Measure how long issues take from start to finish.
+* **No Sprint Planning Required**: Pull issues as capacity allows.
 
-Kanban suits teams with ongoing work, such as support or operations, where priorities shift frequently and fast turnaround is key.
+<img width="508" height="260" alt="Screenshot_Kanban Board (focused)" src="https://github.com/user-attachments/assets/57992055-a74a-4529-b42e-066c5d8f98ba" />
 
-
+Kanban works best if you handle ongoing work, such as support or operations, where priorities change often.
 
 ## How It Works
-Agile teams in Jira use boards to manage their work. Scrum teams plan sprints from the backlog, track progress on the board, and review outcomes in retrospectives. Kanban teams manage work-in-progress limits and optimize flow without fixed iterations.
+* Scrum teams plan sprints from the backlog, track progress on the board, and review outcomes in retrospectives.
+* Kanban teams manage WIP limits and optimize flow without fixed sprints.
 
 ## Example
 A software development team uses Scrum in Jira to plan two-week sprints. The product owner prioritizes the backlog, and the team selects items for the sprint. Tasks move across the board as work progresses. Meanwhile, a support team uses Kanban to manage incoming tickets, ensuring quick turnaround without sprint planning.
-
-<img width="222" height="226" alt="Scrum vs Kanban in Jira" src="https://github.com/user-attachments/assets/ceede356-181c-43e3-8b0a-b38dc9894a9b" />   
-
-
-
-
-
-
 
 ## Related Topics
 - [Topic 2: Key Concepts and Terminology]
@@ -53,5 +61,5 @@ A software development team uses Scrum in Jira to plan two-week sprints. The pro
 
 ---
 **Topic Type:** Concept  
-**Audience:** [Beginner/Intermediate/Advanced]  
-**Estimated Reading Time:** [X] minutes
+**Audience:** Beginner  
+**Estimated Reading Time:** 3 minutes
