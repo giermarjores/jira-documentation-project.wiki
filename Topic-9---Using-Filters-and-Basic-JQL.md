@@ -1,7 +1,11 @@
 # How to Use Filters and Basic JQL
 
 ## Overview
-Using Jira Query Language (JQL), you can search issues with custom queries, organize results into filters, and save those filters for repeated use. JQL helps you find exactly what you need—whether it's issues assigned to you, tasks created this week, or high-priority items with no assignee.
+### What is JQL?
+**Jira Query Language (JQL)** is a specialized search syntax used in Jira to locate issues based on specific criteria such as assignee, status, priority, and creation date. It allows for more precise and flexible searches than the basic search interface.
+
+### What can you do with JQL?
+With JQL, you can build tailored queries to surface exactly the issues you need. You can turn these queries into reusable filters, share them with your team, and even set up subscriptions for regular updates. Whether you're tracking your own tasks, monitoring recent activity, or identifying unassigned high-priority items, JQL gives you full control over how you search.
 
 ## Prerequisites
 - You have access to a Jira project
@@ -31,6 +35,9 @@ Other useful examples:
 * project = "PROJ" AND status = "In Progress" — shows active issues in a specific project
 * created >= -7d — shows issues created in the last 7 days
 * priority = High AND assignee is EMPTY — shows unassigned high-priority issues
+* reporter = currentUser() — shows issues reported by the currently logged-in user
+* due <= endOfDay() — shows issues that are due today
+* status changed TO "Done" AFTER -5d — shows issues marked as Done within the last 5 days
 
 Refer to Topic 26: JQL Quick Reference Guide for more syntax options.
 
@@ -46,14 +53,18 @@ Refer to Topic 26: JQL Quick Reference Guide for more syntax options.
 ## Expected Result
 You can now run saved filters anytime, share them with your team, or set up email subscriptions for updates.
 
+## JQL Syntax Basics
+
+<img width="365" height="149" alt="JQL Syntax Basics" src="https://github.com/user-attachments/assets/d75dd5fd-6921-448e-9225-e1f254e8e10e" />
+
+
+
 ## Troubleshooting
 
 **Problem:** Syntax error when entering query
-
 **Solution:** Check for missing quotes, parentheses, or unsupported fields. Use the autocomplete suggestions.
 
 **Problem:** No results returned
-
 **Solution:** Try simplifying the query or checking project permissions.
 
 ## Next Steps
@@ -66,5 +77,5 @@ You can now run saved filters anytime, share them with your team, or set up emai
 
 ---
 **Topic Type:** Task  
-**Difficulty:** [Easy/Medium/Hard]  
-**Estimated Time:** [X] minutes
+**Difficulty:** [Hard]  
+**Estimated Time:** 2 minutes
