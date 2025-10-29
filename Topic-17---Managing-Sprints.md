@@ -41,12 +41,13 @@ You activate the board and begin tracking progress.
 
 1. Click the Start sprint button.
 2. In the dialog, enter:
-> > > Sprint name
-> > > Duration
-> > > Start date
-> > > End date
-> > > Sprint goal
-<img width="303" height="323" alt="Screenshot_Start sprint dialog" src="https://github.com/user-attachments/assets/57210f7b-13fd-4607-9897-6f9b426b3f13" />
+* Sprint name
+* Duration
+* Start date
+* End date
+* Sprint goal
+<img width="303" height="323" alt="Screenshot_Start sprint dialog" src="https://github.com/user-attachments/assets/c39560b3-64b0-4653-b73e-3bcd051448e2" />
+
 3. Click Start to launch the sprint.
 Best practice: Use consistent sprint durations (e.g., two weeks) to establish team rhythm and improve forecasting.
 
@@ -99,11 +100,12 @@ Would you like a checklist or template for running retrospectives or sprint plan
 
 
 ## Related Topics
-- [Link to concept]
-- [Link to related task]
-- [Link to reference]
+* Topic 5: Understanding Agile in Jira
+* Topic 13: Using the Backlog
+* Topic 14: Setting Up a Scrum Project
+* Topic 19: Generating Reports
 
 ---
 **Topic Type:** Task  
 **Difficulty:** Medium  
-**Estimated Time:** [X] minutes
+**Estimated Time:** 3 to 4 minutes
