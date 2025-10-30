@@ -456,4 +456,6 @@ On the backlog, the epic panel shows:
 
 **Search Bar (Top Center):**
 1. Click search bar or press `/`
-2. Type issue key
+2. Type issue key (e.g., "PROJ-123") to jump directly to that issue
+3. Type text to search across summaries and descriptions
+4. Select from dropdown results or press Enter for full results
