@@ -1,4 +1,4 @@
-# ![logo](https://github.com/giermarjores/jira-documentation-project/blob/main/TCLOC.jpg) Concept: What is Jira Software
+# ![logo](https://github.com/giermarjores/jira-documentation-project/blob/main/TCLOC.jpg) Concept: What is Jera Software
 
 ## ![logo](https://github.com/giermarjores/jira-documentation-project/blob/main/TCLOC.jpg) Purpose
 This page introduces Jira Software as a foundational tool for agile project management and issue tracking. It is intended for new contributors, project stakeholders, and documentation users who need a clear understanding of Jira’s role and capabilities.
