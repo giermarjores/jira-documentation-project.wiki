@@ -83,3 +83,6 @@ Post functions run after a transition completes. They execute in a defined order
 ### Example 3: Auto-Assign on Start Work
 - Goal: Assign issue to user who starts work.
 - Solution: Add Assign to current user post function on “Start Progress.”
+
+Topic 11: Transitioning Issues Through Workflow
+Topic 21: Customizing Workflows
