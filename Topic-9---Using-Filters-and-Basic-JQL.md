@@ -13,7 +13,7 @@ With JQL, you can build tailored queries to surface exactly the issues you need.
 - You have permission to view and save filters
 
 ## Time Estimate
-10–15 minutes
+10–15 minutes.
 
 ## Steps
 
@@ -22,7 +22,7 @@ With JQL, you can build tailored queries to surface exactly the issues you need.
 2. Select **Advanced issue search**.
 3. Switch to JQL mode by clicking **Switch to JQL**.
 
-<img width="1231" height="246" alt="Access Advanced Search2" src="https://github.com/user-attachments/assets/ff421c1c-7a44-48ba-9cfd-fbdd152889ba" />
+<img width="738" height="147" alt="Access Advanced Search2" src="https://github.com/user-attachments/assets/ff421c1c-7a44-48ba-9cfd-fbdd152889ba" />
 
 
 ### Step 2: Enter a Basic JQL Query
@@ -37,7 +37,7 @@ Other useful examples:
 * due <= endOfDay() — shows issues that are due today
 * status changed TO "Done" AFTER -5d — shows issues marked as Done within the last 5 days
 
-<img width="1120" height="443" alt="Enter a Basic Query" src="https://github.com/user-attachments/assets/90be33cd-5609-44b3-bfc9-0d35da1bc6ba" />
+<img width="672" height="265" alt="Enter a Basic Query" src="https://github.com/user-attachments/assets/90be33cd-5609-44b3-bfc9-0d35da1bc6ba" />
 
 Refer to Topic 26: JQL Quick Reference Guide for more syntax options.
 
@@ -45,7 +45,7 @@ Refer to Topic 26: JQL Quick Reference Guide for more syntax options.
 1. Click **Save as** above the results.
 2. Enter a filter name and click **Submit**.
 
-<img width="859" height="505" alt="Save Your Filter" src="https://github.com/user-attachments/assets/765a0313-c25d-414d-bb7b-f00bfdf594c2" />
+<img width="515" height="303" alt="Save Your Filter" src="https://github.com/user-attachments/assets/765a0313-c25d-414d-bb7b-f00bfdf594c2" />
 
 
 ### Step 4: Subscribe to Filter (Optional)
@@ -53,7 +53,7 @@ Refer to Topic 26: JQL Quick Reference Guide for more syntax options.
 2. Find your saved filter and click the ... menu.
 3. Select **Manage subscriptions**.
 
-<img width="747" height="507" alt="Subscribe" src="https://github.com/user-attachments/assets/152c7eb6-119a-4d87-bf5a-390096bb6e69" />
+<img width="523" height="355" alt="Subscribe" src="https://github.com/user-attachments/assets/152c7eb6-119a-4d87-bf5a-390096bb6e69" />
 
 
 ## Expected Result
@@ -61,16 +61,18 @@ You can now run saved filters anytime, share them with your team, or set up emai
 
 ## JQL Syntax Basics
 
-<img width="365" height="149" alt="JQL Syntax Basics" src="https://github.com/user-attachments/assets/d75dd5fd-6921-448e-9225-e1f254e8e10e" />
+<img width="548" height="224" alt="JQL Syntax Basics" src="https://github.com/user-attachments/assets/d75dd5fd-6921-448e-9225-e1f254e8e10e" />
 
 Need more help? You can download the [JQL Cheat Sheet here](https://atlassianblog.wpengine.com/wp-content/uploads/2022/03/atlassian-jql-cheat-sheet-2.pdf)!
 
 ## Troubleshooting
 
 **Problem:** Syntax error when entering query
+
 **Solution:** Check for missing quotes, parentheses, or unsupported fields. Use the autocomplete suggestions.
 
 **Problem:** No results returned
+
 **Solution:** Try simplifying the query or checking project permissions.
 
 ## Next Steps
@@ -83,5 +85,5 @@ Need more help? You can download the [JQL Cheat Sheet here](https://atlassianblo
 
 ---
 **Topic Type:** Task  
-**Difficulty:** [Hard]  
-**Estimated Time:** 2 minutes
+**Difficulty:** Medium 
+**Estimated Time:** 2 hours
