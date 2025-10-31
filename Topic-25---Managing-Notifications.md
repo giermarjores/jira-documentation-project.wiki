@@ -1,56 +1,80 @@
-# How to [Task Name]
+# How to Manage Notifications in Jira
 
 ## Overview
-[One sentence describing what this task accomplishes]
+This task shows you how to configure and manage notifications in Jira, including personal preferences, project-level schemes, and strategies to reduce notification fatigue.
 
 ## Prerequisites
-- [Requirement 1]
-- [Requirement 2]
-- [Required permission or knowledge]
+- You have a valid Jira user account
+- You have access to at least one project
+- You have the Project Administrator permission (for editing notification schemes)
 
 ## Time Estimate
-[X] minutes
+2 hours
 
 ## Steps
 
-### Step 1: [Action]
-[Detailed instruction]
+### Step 1: Access Personal Notification Settings
+1. Click your avatar in the top-right corner.
+2. Select Personal settings > Notifications.
+3. Review your email and in-app notification preferences.
 
-![Screenshot description](../images/screenshots/filename.png)
+### Step 2: Configure Email Preferences
+1. In Personal settings, open Email notifications.
+2. Choose between real-time or digest emails.
+3. Save your changes.
+Tip: Use digest emails to reduce inbox clutter.
 
-**What you see:**
-- [Element 1]
-- [Element 2]
+### Step 3: Watch or Unwatch Issues
+1. Open an issue.
+2. Click the Watch (eye) icon to start receiving updates.
+3. Click again to unwatch.
 
-### Step 2: [Action]
-[Detailed instruction]
+### Step 4: Use the In-App Notification Center
+1. Click the bell icon in the top navigation bar.
+2. Review recent updates and filter by project.
 
-![Screenshot description](../images/screenshots/filename.png)
+### Step 5: Manage Project Notification Schemes
+1. Go to Project settings > Notifications.
+2. Review the notification scheme assigned to the project.
+3. Edit or assign a new scheme if you are a Project Administrator.
 
-### Step 3: [Action]
-[Detailed instruction]
+### Step 6: Adjust Email Frequency
+1. In Personal settings, select Email frequency.
+2. Choose immediate, daily digest, or weekly digest.
+3. Save changes.
 
 ## Expected Result
-[What success looks like]
+You can now manage personal and project-level notifications, control email frequency, and reduce unnecessary alerts while staying informed about important updates.
 
 ## Troubleshooting
 
-**Problem:** [Common issue]  
-**Solution:** [How to fix it]
+**Problem:** You receive too many emails.
+**Solution:** Switch to digest emails or unwatch less critical issues.
 
-**Problem:** [Another issue]  
-**Solution:** [How to fix it]
+**Problem:** You are not receiving notifications.
+**Solution:** Check your email preferences and confirm you are watching the issue or included in the project’s notification scheme.
+
+**Problem:** You cannot edit project notifications.
+**Solution:** Request Project Administrator permissions.
+
+## Tips for Managing Notification Overload
+* Use digest emails instead of real-time alerts.
+* Only watch issues that directly affect your work.
+* Regularly review your notification schemes.
+* Use filters in your email client to organize Jira messages.
 
 ## Next Steps
-- [Related task to do next]
-- [Another logical next step]
+* Learn how to add comments and attachments to issues.
+* Explore automation rules to reduce manual notifications.
+* Review project permissions to understand who can edit schemes.
+
 
 ## Related Topics
-- [Link to concept]
-- [Link to related task]
-- [Link to reference]
+* Topic 10: Adding Comments and Attachments
+* Topic 20: Managing Project Permissions
+* Topic 24: Setting Up Automation Rules
 
 ---
 **Topic Type:** Task  
-**Difficulty:** [Easy/Medium/Hard]  
-**Estimated Time:** [X] minutes
+**Difficulty:** Medium  
+**Estimated Time:** 2 hours
