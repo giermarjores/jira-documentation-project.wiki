@@ -1,56 +1,70 @@
-# How to [Task Name]
+# How to Create and Manage Versions in Jira
 
 ## Overview
-[One sentence describing what this task accomplishes]
+This task shows you how to create, manage, and release versions in Jira to track software features and bug fixes across releases.
 
 ## Prerequisites
-- [Requirement 1]
-- [Requirement 2]
-- [Required permission or knowledge]
+* Access to a Jira Software project
+* Project Administrator permission
+* Familiarity with issues and boards
 
 ## Time Estimate
-[X] minutes
+10-15 minutes
 
 ## Steps
 
-### Step 1: [Action]
-[Detailed instruction]
+### Step 1: Open the Versions Page
+* Go to your project.
+* Select Project settings > Versions (sometimes labeled Releases).
 
-![Screenshot description](../images/screenshots/filename.png)
 
-**What you see:**
-- [Element 1]
-- [Element 2]
+### Step 2: Create a Version
+1. On the Versions page, click Create version.
+2. Enter a name (e.g., v1.0), optional description, and start/release dates.
+3. Click Save.
 
-### Step 2: [Action]
-[Detailed instruction]
+### Step 3: Assign Issues to a Version
+1. Open an issue.
+2. In the Fix version field, select the version you created.
+3. Save the issue.
 
-![Screenshot description](../images/screenshots/filename.png)
+### Step 4: Release a Version
+1. Return to the Versions page.
+2. Select the version and click Release.
+3. Confirm the release date and click Release.
 
-### Step 3: [Action]
-[Detailed instruction]
+### Step 5: Track Progress with Reports
+1. From the Versions page, select a version.
+2. View the Version Report to see completed vs. remaining issues.
 
 ## Expected Result
-[What success looks like]
+You can now create versions, assign issues, release them, and track progress. Versions help you organize work for software releases.
+Note: Versions differ from sprints.
+	• Versions represent release milestones.
+	• Sprints represent short, time-boxed work cycles.
 
 ## Troubleshooting
 
-**Problem:** [Common issue]  
-**Solution:** [How to fix it]
+**Problem:** You cannot see the Versions page.
+**Solution:** Confirm you have Project Administrator permissions.
 
-**Problem:** [Another issue]  
-**Solution:** [How to fix it]
+**Problem:** Issues do not appear in the Version Report.  
+**Solution:** Ensure issues are assigned to the correct Fix version field.
+
+**Problem:** Release button is disabled.
+**Solution:** Check that the version has at least one issue or a set release date.
 
 ## Next Steps
-- [Related task to do next]
-- [Another logical next step]
+* Assign more issues to your version.
+* Generate detailed reports for stakeholders.
+* Explore permissions to delegate version management.
 
 ## Related Topics
-- [Link to concept]
-- [Link to related task]
-- [Link to reference]
+- Topic 2: Key Concepts and Terminology
+- Topic 19: Generating Reports
+- Topic 20: Managing Project Permissions
 
 ---
 **Topic Type:** Task  
 **Difficulty:** [Easy/Medium/Hard]  
-**Estimated Time:** [X] minutes
+**Estimated Time:** 10-15 minutes
