@@ -80,8 +80,8 @@ Need more help? You can download the [JQL Cheat Sheet here](https://atlassianblo
 - Explore more advanced JQL functions
 
 ## Related Topics
-* Topic 8: Searching for Issues
-* Topic 26: JQL Quick Reference Guide
+* [Topic 8: Searching for Issues](#Searching-for-Issues)
+* [Topic 26: JQL Quick Reference Guide](#JQL-Quick-Reference-Guide)
 
 ---
 **Topic Type:** Task  
