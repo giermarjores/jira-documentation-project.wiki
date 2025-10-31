@@ -1,19 +1,85 @@
-# [Reference Title] Reference
+# Workflow Functions Reference
 
 ## Purpose
-[When and why to use this reference]
+Use this reference when you need to customize Jira workflows with conditions, validators, and post functions. These functions control who can transition issues, whether transitions are valid, and what happens after transitions. This guide helps you choose the right function, configure it, and understand execution order.
 
 ## Quick Reference Table
 
-| Item | Description | Example ||------|-------------|---------|| [Item 1] | [Description] | [Example] || [Item 2] | [Description] | [Example] || [Item 3] | [Description] | [Example] |
+| Item | Description | Example ||------|-------------|---------|| [Condition] | [Description] | [Example] || [Validator] | [Description] | [Example] || [Post Function] | [Description] | [Example] |
+
 ## Detailed Information
 
-### [Category 1]
-[Detailed explanation]
+### Conditions (When can transition happen?)
+Conditions determine who can see or use a transition. If the condition fails, the transition button is hidden.
+- User is in role
+- Description: Transition available only if user belongs to a project role.
+- Use Case: Allow only “Developers” to start work.
+- Configuration Example: Add condition → Select Project Role → Choose Developers.
+- Condition configuration screenshot
+- User is assignee/reporter
+- Description: Transition available only to the issue’s assignee or reporter.
+- Use Case: Let reporters close their own issues.
+- Configuration Example: Add condition → Select Only Assignee.
+- Field has value
+- Description: Transition available only if a field is populated.
+- Use Case: Require “Priority” before moving to “In Progress.”
+- Permission check
+- Description: Transition available only if user has a specific permission.
+- Use Case: Restrict “Approve” transition to users with “Transition Issues” permission.
 
-### [Category 2]
-[Detailed explanation]
+### Validators (Is transition allowed?)
+Validators run after the transition is triggered but before it completes. If validation fails, the transition is blocked with an error message.
+- Field required
+- Description: Ensures a field is filled before transition.
+- Use Case: Require “Resolution” before closing an issue.
+- Configuration Example: Add validator → Select Field Required → Choose Resolution.
+- Validator configuration screenshot
+- User permission validator
+- Description: Checks if user has a specific permission.
+- Use Case: Ensure only users with “Close Issues” permission can close.
+- Parent status validator
+- Description: Ensures parent issue is in a specific status.
+- Use Case: Prevent subtask closure until parent is “In Progress.”
+
+### Post Functions (What happens after transition?)
+Post functions run after a transition completes. They execute in a defined order:
+- Create change history
+- Update issue status
+- Execute custom post functions
+- Fire events
+- Assign to current user
+- Description: Assigns issue to the user performing the transition.
+- Use Case: When moving to “In Progress,” assign to developer.
+- Post function screenshot
+- Update field value
+- Description: Automatically sets a field value.
+- Use Case: Set “Resolution = Fixed” when closing.
+- Add comment
+- Description: Adds a predefined comment.
+- Use Case: Add “Issue closed by workflow rule.”
+- Create subtask
+- Description: Creates a subtask automatically.
+- Use Case: Generate QA subtask when moving to “Ready for Test.”
+- Send notification
+- Description: Sends email to selected recipients.
+- Use Case: Notify stakeholders when issue is resolved.
+- Fire event
+- Description: Triggers Jira events for listeners or automation.
+- Use Case: Fire “Issue Closed” event for reporting tools.
+
+## Company-Managed vs Team-Managed Differences
+- Company-managed projects: Full access to all workflow functions, including advanced validators and post functions.
 
 ## Examples
 
-### Example 1: [Scenario]
+### Example 1: Restricting Transition to Developers
+- Goal: Only developers can move issues to “In Progress.”
+- Solution: Add User is in role condition with Developers.
+
+### Example 2: Ensuring Resolution Before Closing
+- Goal: Prevent closure without a resolution.
+- Solution: Add Field required validator for Resolution.
+
+### Example 3: Auto-Assign on Start Work
+- Goal: Assign issue to user who starts work.
+- Solution: Add Assign to current user post function on “Start Progress.”
