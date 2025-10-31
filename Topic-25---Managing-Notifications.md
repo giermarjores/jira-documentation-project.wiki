@@ -3,6 +3,21 @@
 ## Overview
 This task shows you how to configure and manage notifications in Jira, including personal preferences, project-level schemes, and strategies to reduce notification fatigue.
 
+Jira provides two main types of notifications:
+
+**Email notifications**
+- Sent to your registered email address.
+- Useful for keeping track of updates when you are not logged into Jira.
+- Can be configured as real-time alerts (sent immediately) or digest emails (daily or weekly summaries).
+- Best for users who need a record of updates outside Jira or who prefer to manage tasks from their inbox.
+
+**In-app notifications**
+- Appear in the notification center (bell icon) inside Jira.
+- Provide real-time updates while you are actively working in the system.
+- Less disruptive than email and ideal for quick status checks.
+Tip: Use a combination of both. For example, rely on in-app notifications during the workday and digest emails for end-of-day summaries.
+
+
 ## Prerequisites
 - You have a valid Jira user account
 - You have access to at least one project
