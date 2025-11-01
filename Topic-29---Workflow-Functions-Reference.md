@@ -5,7 +5,8 @@ Use this reference when you need to customize Jira workflows with conditions, va
 
 ## Quick Reference Table
 
-| Item | Description | Example ||------|-------------|---------|| [Condition] | [Description] | [Example] || [Validator] | [Description] | [Example] || [Post Function] | [Description] | [Example] |
+<img width="521" height="288" alt="reference table" src="https://github.com/user-attachments/assets/bff1f2e3-a09a-4aed-ad91-94ea1d92ae19" />
+
 
 ## Detailed Information
 
@@ -68,7 +69,8 @@ Post functions run after a transition completes. They execute in a defined order
 - Use Case: Fire “Issue Closed” event for reporting tools.
 
 ## Company-Managed vs Team-Managed Differences
-- Company-managed projects: Full access to all workflow functions, including advanced validators and post functions.
+* **Company-managed projects**: Full access to all workflow functions, including advanced validators, conditions, and post functions. Ideal for complex workflows that require granular control and centralized administration.
+* **Team-managed projects**: Simplified workflow configuration designed for ease of use. You can create and edit workflows directly from the board, but advanced functions like custom validators and post functions are not available. Best suited for autonomous teams that prioritize flexibility over administrative complexity.
 
 ## Examples
 
