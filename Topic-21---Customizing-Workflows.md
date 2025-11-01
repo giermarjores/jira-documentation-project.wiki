@@ -1,4 +1,4 @@
-# Customizing Workflows
+# Customizing Workload
 
 ## Overview
 Workflows define the sequence of statuses and transitions an issue follows from creation to completion.  
