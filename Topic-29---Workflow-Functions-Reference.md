@@ -2,6 +2,11 @@
 
 ## Purpose
 Use this reference when you need to customize Jira workflows with conditions, validators, and post functions. These functions control who can transition issues, whether transitions are valid, and what happens after transitions. This guide helps you choose the right function, configure it, and understand execution order.
+By consulting this reference, administrators and project teams can align workflow behavior with organizational policies, improve consistency across projects, and reduce manual errors. It also provides a foundation for scaling processes as teams grow, ensuring that workflows remain both efficient and adaptable to changing requirements.
+
+
+<img width="418" height="386" alt="Function Configuration" src="https://github.com/user-attachments/assets/8385facc-95a1-40dd-a2fc-7340aa208694" />
+
 
 ## Quick Reference Table
 
