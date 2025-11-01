@@ -1,7 +1,13 @@
 # How to Use the Backlog in Jira
 
 ## Overview
-The Scrum backlog displays project issues grouped into backlog and sprints. You use it to plan, refine, and prepare work for your team.  allowing you to create, rank, and assign task.
+The Scrum backlog in Jira helps you manage and organize tasks for Agile development. It shows issues grouped into the product backlog and active sprints.
+You can:
+- Create and rank issues
+- Assign tasks to team members
+- Move items into sprints
+- Reorder tasks with drag-and-drop
+Backlog grooming keeps work clear and actionable. Review issues, split large tasks, estimate with story points, and remove outdated items. A clean backlog supports better sprint planning and team focus.
 
 ## Prerequisites
 - You have a Scrum project set up in Jira.
