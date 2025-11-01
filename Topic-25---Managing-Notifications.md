@@ -24,7 +24,7 @@ Tip: Use a combination of both. For example, rely on in-app notifications during
 - You have the Project Administrator permission (for editing notification schemes)
 
 ## Time Estimate
-2 hours
+10-15 minutes
 
 ## Steps
 
@@ -32,6 +32,9 @@ Tip: Use a combination of both. For example, rely on in-app notifications during
 1. Click your avatar in the top-right corner.
 2. Select Personal settings > Notifications.
 3. Review your email and in-app notification preferences.
+
+<img width="357" height="287" alt="Personal settings Notification" src="https://github.com/user-attachments/assets/0d398fa7-67ef-41cc-a0c1-71eaaabc166e" />
+
 
 ### Step 2: Configure Email Preferences
 1. In Personal settings, open Email notifications.
