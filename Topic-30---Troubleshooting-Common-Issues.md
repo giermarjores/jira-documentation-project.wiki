@@ -48,7 +48,7 @@ Follow the checklist in each section before escalating to project admins or supp
 
 ---
 
-## Troubleshooting Workflow (quick checklist)
+## Travelshooting Workflow (quick checklist)
 1. Reproduce the problem and note exact steps and error messages.  
 2. Check your permissions and role for the affected project.  
 3. Verify filters, board settings, and workflow mappings.  
