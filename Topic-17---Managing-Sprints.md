@@ -32,6 +32,7 @@ You define the scope and goal of the sprint before it begins.
 3. Assign issues to team members based on capacity and skill.
 4. Click the ••• menu next to the sprint name and select Edit sprint.
 5. Set a clear sprint goal that reflects the intended outcome (e.g., “Launch mobile login feature”).
+
 Tip: A well-defined sprint goal helps the team stay focused and aligned throughout the sprint.
 
 <img width="464" height="212" alt="Sprint Planning" src="https://github.com/user-attachments/assets/671ea473-d500-4199-91fb-a40624c40c4b" />
@@ -68,6 +69,7 @@ Completing the sprint closes the time-box and transitions unfinished work.
 
 2. Click the Complete sprint button.
 <img width="302" height="269" alt="Screenshot_Complete Sprint Button" src="https://github.com/user-attachments/assets/74f1dfb2-9898-4d8e-b475-a9ecce3e7db6" />
+
 3. Jira will prompt you to move incomplete issues to:
 > > > The next sprint (if available)
 > > > The backlog
@@ -75,7 +77,17 @@ Completing the sprint closes the time-box and transitions unfinished work.
 > > > **Sprint Report**: Completed vs. incomplete issues
 > > > **Burndown Chart**: Remaining work over time
 > > > **Velocity Chart**: Delivery rate across sprints
-Note: Incomplete issues are never deleted—they’re reassigned for future planning.
+Note: Incomplete issues are never deleted. Jira will ask where to move any issues not marked as “Done.” 
+You can:
+- Move them to the next sprint (if one exists)
+- Send them back to the backlog for future planning
+
+After completing the sprint, Jira creates several reports to help you analyze performance:
+- Sprint Report: Shows completed vs. incomplete issues
+- Burndown Chart: Tracks remaining work over time
+- Velocity Chart: Displays delivery trends across sprints
+
+Let me know if you'd like this formatted for a specific platform or integrated into a larger document.
 
 ## Expected Result 
 After you complete a sprint, it no longer appears in the Backlog view. However, you can still access all related data in the Reports section.
@@ -100,10 +112,10 @@ Would you like a checklist or template for running retrospectives or sprint plan
 
 
 ## Related Topics
-* Topic 5: Understanding Agile in Jira
-* Topic 13: Using the Backlog
-* Topic 14: Setting Up a Scrum Project
-* Topic 19: Generating Reports
+* [Topic 5: Understanding Agile in Jira](#Understanding-Agile-in-Jira)
+* [Topic 13: Using the Backlog](# Using-the-Backlog)
+* [Topic 14: Setting Up a Scrum Project](#Setting-Up-a-Scrum-Project)
+* [Topic 19: Generating Reports](#Generating-Reports)
 
 ---
 **Topic Type:** Task  
