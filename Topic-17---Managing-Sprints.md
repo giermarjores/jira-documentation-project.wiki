@@ -50,6 +50,7 @@ You activate the board and begin tracking progress.
 <img width="303" height="323" alt="Screenshot_Start sprint dialog" src="https://github.com/user-attachments/assets/c39560b3-64b0-4653-b73e-3bcd051448e2" />
 
 3. Click Start to launch the sprint.
+
 Best practice: Use consistent sprint durations (e.g., two weeks) to establish team rhythm and improve forecasting.
 
 ### Step 4: Work
@@ -71,12 +72,12 @@ Completing the sprint closes the time-box and transitions unfinished work.
 <img width="302" height="269" alt="Screenshot_Complete Sprint Button" src="https://github.com/user-attachments/assets/74f1dfb2-9898-4d8e-b475-a9ecce3e7db6" />
 
 3. Jira will prompt you to move incomplete issues to:
-> > > The next sprint (if available)
-> > > The backlog
+* The next sprint (if available)
+* The backlog
 4. Sprint reports are generated automatically, including:
-> > > **Sprint Report**: Completed vs. incomplete issues
-> > > **Burndown Chart**: Remaining work over time
-> > > **Velocity Chart**: Delivery rate across sprints
+* **Sprint Report**: Completed vs. incomplete issues
+* **Burndown Chart**: Remaining work over time
+* **Velocity Chart**: Delivery rate across sprints
 Note: Incomplete issues are never deleted. Jira will ask where to move any issues not marked as “Done.” 
 You can:
 - Move them to the next sprint (if one exists)
@@ -113,7 +114,7 @@ Would you like a checklist or template for running retrospectives or sprint plan
 
 ## Related Topics
 * [Topic 5: Understanding Agile in Jira](#Understanding-Agile-in-Jira)
-* [Topic 13: Using the Backlog](# Using-the-Backlog)
+* [Topic 13: Using the Backlog](#Using-the-Backlog)
 * [Topic 14: Setting Up a Scrum Project](#Setting-Up-a-Scrum-Project)
 * [Topic 19: Generating Reports](#Generating-Reports)
 
