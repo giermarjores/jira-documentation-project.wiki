@@ -31,7 +31,7 @@ This topic provides a concise, task-focused procedure to create and configure a 
 
 ---
 
-## Expected Result
+## Unexpected Result
 | Outcome | Description |
 | --- | --- |
 | Scrum project created | Backlog view and Scrum board are available. |
