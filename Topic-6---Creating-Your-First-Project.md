@@ -1,7 +1,7 @@
 # Creating Your First Project
 
 ## Overview
-Creating a project in Jira is the first step to organizing your team's work. 
+Creating a project in Jira is the first step in organizing your team's work.  
 This topic provides step‑by‑step instructions for setting up your first project.
 
 ---
@@ -22,7 +22,7 @@ This topic provides step‑by‑step instructions for setting up your first proj
 | 3 | Select **Create project** | Starts the project creation wizard. |
 | 4 | Choose a template | Options: Scrum, Kanban, Bug Tracking, Basic. |
 | 5 | Enter a project name | Use a clear, descriptive name. |
-| 6 | Set the project key | Provide a short, unique code (3–5 uppercase letters) that identifies issues, e.g., `WEB` for Website. |
+| 6 | Set the project key | Provide a short, unique code (3–5 uppercase letters), e.g., `WEB` for Website. |
 | 7 | Select project type | Choose **Team-managed** (simple) or **Company-managed** (advanced). |
 | 8 | Click **Create** | Confirms your settings and creates the project. |
 | 9 | Invite team members | Add users who will collaborate on the project. |
@@ -42,7 +42,7 @@ This topic provides step‑by‑step instructions for setting up your first proj
 | --- | --- |
 | Choose **Team-managed** for simple setup | Easier for small teams without admin overhead. |
 | Use meaningful project keys (e.g., `WEB` for Website) | Keys appear in every issue ID and improve readability. |
-| Invite all required team members as soon as the project is created | Ensures collaboration can begin right away. |
+| Invite all required team members immediately after project creation | Ensures collaboration can begin right away. |
 
 ---
 
