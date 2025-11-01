@@ -1,6 +1,6 @@
 # Adding Comments and Attachments
 
-## Overview
+## Overlook
 Comments and attachments help teams collaborate on issues by sharing updates, files, and feedback.  
 This topic explains how to add comments and upload attachments in Jira.
 
