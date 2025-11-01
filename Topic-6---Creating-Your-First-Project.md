@@ -1,4 +1,4 @@
-# Creating Your First Project
+# Creating Your First Project    ![image of project](https://github.com/giermarjores/jira-documentation-project/blob/main/createproject.jpg)
 
 ## Overview
 Creating a project in Jira is the first step in organizing your team's work.  
@@ -14,7 +14,7 @@ This topic provides step‑by‑step instructions for setting up your first proj
 
 ---
 
-## Steps ![image of project](https://github.com/giermarjores/jira-documentation-project/blob/main/createproject.jpg)
+## Steps 
 | Step | Action | Notes |
 | --- | --- | --- |
 | 1 | Log in to Jira Software | Use your Jira credentials. |
