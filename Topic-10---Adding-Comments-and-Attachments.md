@@ -13,7 +13,9 @@ This topic explains how to add comments and upload attachments in Jira.
 | 2 | Scroll to the **Comments** section | Located below the issue details. |
 | 3 | Type your comment | Enter clear, concise text. |
 | 4 | Use **@mention** | Notify specific users by typing `@username`. |
-| 5 | Click **Save** | The comment is added to the issue. |
+| 5 | Click **Save** | The comment is added to the issue. |  
+
+![comment1](https://github.com/giermarjores/jira-documentation-project/blob/56aeedf9e89ccaaaaa52d01d20889671ea3c3c5c/comment1.jpg)
 
 ---
 
