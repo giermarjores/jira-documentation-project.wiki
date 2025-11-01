@@ -15,8 +15,8 @@ This topic introduces the essential Jira concepts and terms. It is intended for 
 | Backlog | A prioritized list of issues not yet scheduled |
 | Epic | A large body of work divided into smaller stories or tasks |
 
-### Core Concepts
-Common Issue Types
+## Core Concepts
+### Common Issue Types
 
 | Issue Type | Description |
 | --- | --- |
