@@ -39,19 +39,24 @@ This task shows you how to create, manage, and release versions in Jira to track
 
 ## Expected Result
 You can now create versions, assign issues, release them, and track progress. Versions help you organize work for software releases.
+
 Note: Versions differ from sprints.
-	• Versions represent release milestones.
-	• Sprints represent short, time-boxed work cycles.
+
+* Versions represent release milestones.
+* Sprints represent short, time-boxed work cycles.
 
 ## Troubleshooting
 
 **Problem:** You cannot see the Versions page.
+
 **Solution:** Confirm you have Project Administrator permissions.
 
-**Problem:** Issues do not appear in the Version Report.  
+**Problem:** Issues do not appear in the Version Report.
+  
 **Solution:** Ensure issues are assigned to the correct Fix version field.
 
 **Problem:** Release button is disabled.
+
 **Solution:** Check that the version has at least one issue or a set release date.
 
 ## Next Steps
@@ -60,9 +65,9 @@ Note: Versions differ from sprints.
 * Explore permissions to delegate version management.
 
 ## Related Topics
-- Topic 2: Key Concepts and Terminology
-- Topic 19: Generating Reports
-- Topic 20: Managing Project Permissions
+- [Topic 2: Key Concepts and Terminology](#Key-Concept-and-Terminology)
+- [Topic 19: Generating Reports](#Generating-Reports)
+- [Topic 20: Managing Project Permissions](#Managing-Project-Permissions)
 
 ---
 **Topic Type:** Task  
