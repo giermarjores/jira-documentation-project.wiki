@@ -1,8 +1,7 @@
 # Keyboard Shortcuts
 
 ## Overview
-Keyboard shortcuts speed up navigation and common actions in Jira.  
-Reduce mouse use and speed up repeatable workflows.
+Keyboard shortcuts speed up navigation and common actions in Jira. Reduce mouse use and speed up repeatable workflows.
 
 
 ---
