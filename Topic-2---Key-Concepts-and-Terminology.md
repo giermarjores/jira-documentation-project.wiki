@@ -60,7 +60,6 @@ This topic introduces the essential Jira concepts and terms. It is intended for 
 | Done | Work completed |
 
 ### Board Types
-### Board Types
 | Board Type | Description |
 | --- | --- |
 | Scrum Board | Displays issues in sprints with backlog |
