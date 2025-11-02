@@ -5,7 +5,8 @@ Agile project management in Jira helps you deliver value step by step, instead o
 
 ## What is Agile Project Management?
 Agile project management is a way of organizing work so that teams can respond quickly to change and deliver results often. Instead of creating one large plan and following it rigidly, Agile encourages you to break work into smaller pieces, deliver them in short cycles, and gather feedback along the way.
-For beginners, think of Agile as a mindset rather than just a process. The key ideas are:
+For beginners, think of Agile as a mindset rather than just a process. 
+The key ideas are:
 * Iterative development: You deliver small, usable parts of a product regularly.
 * Collaboration: You work closely with your team and stakeholders.
 * Adaptability: You adjust plans when priorities or conditions change.
@@ -16,6 +17,7 @@ Jira Software supports Agile by giving you:
 - **Boards** to visualize work
 - **Backlogs** to organize and prioritize issues
 - **Sprints** to plan and deliver in time-boxed cycles
+
 With these tools, you can apply Agile principles in a practical way, even if your team is new to the methodology.
 
 
