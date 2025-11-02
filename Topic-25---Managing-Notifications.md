@@ -28,38 +28,46 @@ Tip: Use a combination of both. For example, rely on in-app notifications during
 
 ## Steps
 
-### Step 1: Access Personal Notification Settings
+### Access Personal Notification Settings
 1. Click your avatar in the top-right corner.
-2. Select Personal settings > Notifications.
+2. Select Personal settings > Notification Settings.
+
+<img width="377" height="114" alt="Notification Setting" src="https://github.com/user-attachments/assets/9f48cca8-b3e2-4bd4-a46e-8f573bbe8907" />
+
 3. Review your email and in-app notification preferences.
 
-<img width="357" height="287" alt="Personal settings Notification" src="https://github.com/user-attachments/assets/0d398fa7-67ef-41cc-a0c1-71eaaabc166e" />
-
-
-### Step 2: Configure Email Preferences
+### Configure Email Preferences
 1. In Personal settings, open Email notifications.
-2. Choose between real-time or digest emails.
-3. Save your changes.
-Tip: Use digest emails to reduce inbox clutter.
+2. Select **Spaces and work items**.
 
-### Step 3: Watch or Unwatch Issues
+<img width="173" height="168" alt="Spaces and work items or digests" src="https://github.com/user-attachments/assets/9e026178-b255-4de5-876b-5ac14d53567b" />
+
+3. Uncheck unnecessary emails in the default notification settings.
+
+ <img width="672" height="388" alt="Notification Setting" src="https://github.com/user-attachments/assets/d34aead4-15ac-4441-a1f7-4b1d7e7defc4" />
+
+
+### Adjust Email Frequency
+1. In Personal settings, select Email frequency.
+2. Choose immediate, daily digest, or weekly digest.
+3. Save changes.
+
+<img width="586" height="231" alt="E-mail frequency" src="https://github.com/user-attachments/assets/96393678-91e6-44b9-9b92-0f255a6fd7fc" />
+
+### Watch or Unwatch Issues
 1. Open an issue.
 2. Click the Watch (eye) icon to start receiving updates.
 3. Click again to unwatch.
 
-### Step 4: Use the In-App Notification Center
+### Use the In-App Notification Center
 1. Click the bell icon in the top navigation bar.
 2. Review recent updates and filter by project.
 
-### Step 5: Manage Project Notification Schemes
+### Manage Project Notification Schemes
 1. Go to Project settings > Notifications.
 2. Review the notification scheme assigned to the project.
 3. Edit or assign a new scheme if you are a Project Administrator.
 
-### Step 6: Adjust Email Frequency
-1. In Personal settings, select Email frequency.
-2. Choose immediate, daily digest, or weekly digest.
-3. Save changes.
 
 ## Expected Result
 You can now manage personal and project-level notifications, control email frequency, and reduce unnecessary alerts while staying informed about important updates.
