@@ -23,8 +23,8 @@ Tip: Use a combination of both. For example, rely on in-app notifications during
 - You have access to at least one project
 - You have the Project Administrator permission (for editing notification schemes)
 
-## Time Estimate
-10-15 minutes
+## Estimated time
+2 hours
 
 ## Steps
 
