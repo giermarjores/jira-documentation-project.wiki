@@ -1,0 +1,123 @@
+# How to Configure Issue Types and Screens in Jira
+
+## Overview
+**Configuring Issue Types and Screens** in Jira lets you decide what kinds of issues your project will track and which fields appear when users create, edit, or view them. In company‑managed projects, this setup ensures consistency across teams, reduces clutter, and helps capture the right information at the right time. It also provides administrators with flexibility to align Jira with organizational standards, support reporting requirements, and create a smoother user experience by showing only the most relevant fields for each issue type and action.
+
+## Prerequisites
+* You must be a Project Administrator or Jira Administrator.
+* Familiarity with Jira Cloud navigation.
+* Access to the Project Settings menu.
+
+## Time Estimate
+20-30 minutes
+
+## Steps
+
+### Step 1: Understand the Relationship Between Issue Types and Screens
+Before configuring, you need to understand the hierarchy:
+* Issue Type → defines the kind of work (e.g., Bug, Task, Epic).
+* Issue Type Scheme → groups issue types available in a project.
+* Screen Scheme → maps actions (Create, Edit, View) to screens.
+* Screens → define which fields appear during those actions.
+This relationship ensures that the right fields appear for the right issue types.
+
+### Step 2: Create a Custom Issue Type
+- Go to Jira Settings > Issues.
+- Select Issue Types.
+- Click Add Issue Type.
+- Enter a Name (e.g., “Customer Request”).
+- Choose Standard Issue Type or Sub-task.
+- Save.
+
+### Configure an Issue Type Scheme
+- In Jira Settings > Issues, select Issue Type Schemes.
+- Choose an existing scheme or create a new one.
+- Add your custom issue type to the scheme.
+- Associate the scheme with your project.
+
+### Edit Screens (Create, Edit, View)
+- Go to Jira Settings > Issues > Screens.
+- Select an existing screen or create a new one.
+- Add or remove fields as needed.
+- Example: Add Customer Priority to the Create screen.
+
+### Configure Field Tabs
+- Open the screen editor.
+- Use Tabs to group fields logically.
+Example: “Details” tab for description and priority.
+Example: “Tracking” tab for time estimates.
+
+### Associate Screens with Issue Types
+Go to Screen Schemes.
+- Map each action (Create, Edit, View) to a screen.
+- Link the screen scheme to an Issue Type Screen Scheme.
+- Associate the issue type screen scheme with your project.
+
+
+## Expected Result
+* Your project now includes a custom issue type.
+* The issue type is part of an issue type scheme.
+* Each action (Create, Edit, View) uses the correct screen.
+* Fields appear only where they are relevant.
+
+## Troubleshooting
+
+**Problem:** Custom issue type does not appear in the project.  
+
+**Solution:** Verify that the issue type is added to the project’s issue type scheme.
+
+
+**Problem:** Fields are missing when creating or editing an issue. 
+
+**Solution:** Check that the field is added to the correct screen and that the screen is mapped in the screen scheme.
+
+
+**Problem:** Fields appear but are not editable.  
+
+**Solution:** Confirm field context and permissions in Field Configurations.
+
+
+**Problem:** A field is visible on one action (e.g., Create) but not on another (e.g., Edit).
+
+**Solution:** Remember that each action uses its own screen. Add the field to all relevant screens in the screen scheme.
+
+
+**Problem:** Changes to screens are not reflected immediately.
+
+**Solution:** Clear your browser cache or refresh the issue page. In some cases, Jira requires a page reload to display updated fields.
+
+
+**Problem:** Workflow transitions show unexpected fields.
+
+**Solution:** Check if a transition screen is configured in the workflow. Transition screens override the default screen scheme for that action.
+
+
+**Problem:** Users report inconsistent field visibility across projects.
+
+**Solution:** Confirm that the same issue type scheme and screen scheme are applied consistently. Company‑managed projects allow different configurations, so alignment must be intentional.
+
+
+## Configuration Best Practices
+* **Keep screens focused**: Only include fields that users truly need. Too many fields slow down adoption and reduce data quality.
+* **Use tabs strategically**: Group related fields (e.g., “Details,” “Tracking”) so users can find information quickly.
+* **Document your design**: Record why each custom issue type or field exists. This avoids confusion when onboarding new team members.
+* **Test before rollout**: Apply changes in a sandbox or test project first. Confirm that workflows, permissions, and reports still function as expected.
+* **Review regularly**: Schedule audits of issue types, schemes, and screens. Remove unused fields or types to keep the system lean.
+* **Align with reporting needs**: Ensure required fields for dashboards or compliance reports are always visible on the correct screens.
+* **Balance flexibility and control**: Allow customization where it helps teams, but maintain standards across projects to avoid fragmentation.
+* **Communicate changes**: Let users know when new fields or issue types are introduced, and provide short usage guidelines.
+
+## Next Steps
+* Configure Custom Fields.
+* Review Field Types Reference.
+* Explore Key Concepts and Terminology.
+
+## Related Topics
+- [Topic 2: Key Concepts and Terminology](#Key-Concept-and-Terminology)
+- [Topic 22: Creating Custom Fields](#Creating-Custom-Fields)
+- [Topic 28: Field Types Reference](#Field-Types-Reference)
+
+---
+**Topic Type:** Task  
+**Difficulty:** Hard  
+**Estimated Time:** 20-30 minutes
