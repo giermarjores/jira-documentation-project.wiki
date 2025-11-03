@@ -7,7 +7,8 @@ You can:
 - Assign tasks to team members
 - Move items into sprints
 - Reorder tasks with drag-and-drop
-Backlog grooming keeps work clear and actionable. Review issues, split large tasks, estimate with story points, and remove outdated items. A clean backlog supports better sprint planning and team focus.
+
+Backlog grooming keeps work clear and actionable. Review issues, split large tasks, estimate with story points, and remove outdated items. A well-maintained backlog supports more effect sprint planning and sharper team focus.
 
 ## Prerequisites
 - You have a Scrum project set up in Jira.
