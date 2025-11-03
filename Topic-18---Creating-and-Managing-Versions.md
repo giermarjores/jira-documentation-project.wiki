@@ -9,7 +9,7 @@ This task shows you how to create, manage, and release versions in Jira to track
 * Familiarity with issues and boards
 
 ## Time Estimate
-10-15 minutes
+2 hours
 
 ## What Are Versions and Releases?
 - Versions (also called releases) represent milestones in your project.
