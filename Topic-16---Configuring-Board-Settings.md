@@ -22,7 +22,11 @@ This topic provides a structured procedure for configuring board elements that i
 | 4 | Configure swimlanes | Group issues by assignee, epic, priority, or custom JQL queries. |
 | 5 | Set quick filters | Create filters for focused views (e.g., `Only My Issues`, `High Priority`). |
 | 6 | Configure card colors | Apply color rules based on priority, issue type, or custom conditions. |
-| 7 | Set working days | Define active workdays to improve sprint and velocity reporting. |
+| 7 | Set working days | Define active workdays to improve sprint and velocity reporting. |　　
+
+![1](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure1.jpg)
+
+
 
 ---
 
