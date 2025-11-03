@@ -1,7 +1,7 @@
-# How to Configure Issue Types and Screens in Jira
+# How to Configure Work Types and Screens in Jira
 
 ## Overview
-**Configuring Issue Types and Screens** in Jira lets you decide what kinds of issues your project will track and which fields appear when users create, edit, or view them. In company‑managed projects, this setup ensures consistency across teams, reduces clutter, and helps capture the right information at the right time. It also provides administrators with flexibility to align Jira with organizational standards, support reporting requirements, and create a smoother user experience by showing only the most relevant fields for each issue type and action.
+**Configuring Work Types and Screens** in Jira lets you decide what kinds of works your project will track and which fields appear when users create, edit, or view them. In company‑managed projects, this setup ensures consistency across teams, reduces clutter, and helps capture the right information at the right time. It also provides administrators with flexibility to align Jira with organizational standards, support reporting requirements, and create a smoother user experience by showing only the most relevant fields for each work type and action.
 
 ## Prerequisites
 * You must be a Project Administrator or Jira Administrator.
@@ -13,41 +13,55 @@
 
 ## Steps
 
-### Step 1: Understand the Relationship Between Issue Types and Screens
+### Step 1: Understand the Relationship Between Work Types and Screens
 Before configuring, you need to understand the hierarchy:
-* Issue Type → defines the kind of work (e.g., Bug, Task, Epic).
-* Issue Type Scheme → groups issue types available in a project.
+* Work Type → defines the kind of work (e.g., Bug, Task, Epic).
+* Work Type Scheme → groups work types available in a project.
 * Screen Scheme → maps actions (Create, Edit, View) to screens.
 * Screens → define which fields appear during those actions.
-This relationship ensures that the right fields appear for the right issue types.
+This relationship ensures that the right fields appear for the right work types.
 
 ### Step 2: Create a Custom Issue Type
-- Go to Jira Settings > Issues.
-- Select Issue Types.
-- Click Add Issue Type.
-- Enter a Name (e.g., “Customer Request”).
-- Choose Standard Issue Type or Sub-task.
-- Save.
+- Go to Jira **Settings** > **Work types**.
+- Select **Work types**.
+- Click Add Work type.
 
-### Configure an Issue Type Scheme
-- In Jira Settings > Issues, select Issue Type Schemes.
+<img width="713" height="308" alt="Add work type" src="https://github.com/user-attachments/assets/7a670aae-3fe4-45f1-b163-4730a2e94ec5" />
+
+- Enter a **Name** (e.g., “Customer Request”) and **Description**.
+- Select a **Work type scheme**.
+- Choose Standard Work Type or Sub-task.
+- Click on **Add**.
+
+<img width="452" height="364" alt="Add work type field" src="https://github.com/user-attachments/assets/abee8e1e-d7c8-4492-855e-a583d696dccc" />
+
+### Step 3: Configure an Work Type Scheme
+- In Jira **Settings** > **Work types**, select **Work Type Schemes**.
 - Choose an existing scheme or create a new one.
 - Add your custom issue type to the scheme.
 - Associate the scheme with your project.
 
-### Edit Screens (Create, Edit, View)
-- Go to Jira Settings > Issues > Screens.
+<img width="684" height="446" alt="Add issue type scheme" src="https://github.com/user-attachments/assets/9c5ba62b-f1c1-4457-8ace-c0fb8bc98595" />
+
+
+### Step 4: Edit Screens (Create, Edit, View)
+- Go to Jira Settings > **Work Items** > **Screens**.
 - Select an existing screen or create a new one.
 - Add or remove fields as needed.
-- Example: Add Customer Priority to the Create screen.
+Example: Add Customer Priority to the Create screen.
 
-### Configure Field Tabs
-- Open the screen editor.
-- Use Tabs to group fields logically.
-Example: “Details” tab for description and priority.
-Example: “Tracking” tab for time estimates.
+<img width="701" height="392" alt="Add or remove fields" src="https://github.com/user-attachments/assets/73e30de6-14ac-4a28-a90e-35f303ac63bf" />
 
-### Associate Screens with Issue Types
+
+### Step 5: Configure Field Tabs
+- Go to Jira **Settings** > ****Work Items**** > **Field configurations**.
+- Select an existing field configuration or create a new one.
+- Turn the **Required** toggle switch on or off for each field, depending on your preference.
+
+<img width="709" height="284" alt="Field configuration" src="https://github.com/user-attachments/assets/3518b94c-b324-4a33-b896-3396d9e185f0" />
+
+
+### Step 6: Associate Screens with Issue Types
 Go to Screen Schemes.
 - Map each action (Create, Edit, View) to a screen.
 - Link the screen scheme to an Issue Type Screen Scheme.
