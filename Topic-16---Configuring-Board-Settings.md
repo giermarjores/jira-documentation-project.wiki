@@ -24,7 +24,20 @@ This topic provides a structured procedure for configuring board elements that i
 | 6 | Configure card colors | Apply color rules based on priority, issue type, or custom conditions. |
 | 7 | Set working days | Define active workdays to improve sprint and velocity reporting. |　　
 
-![1](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure1.jpg)
+1   
+![1](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure1.jpg)  
+2  
+![2](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure2.jpg)  
+3  
+![3](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure3.jpg)  
+4  
+![4](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure4.jpg)  
+5  
+![5](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure5.jpg)  
+6  
+![6](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure6.jpg)  
+7  
+![7](https://github.com/giermarjores/jira-documentation-project/blob/0062eefb5abf526a8d0353aa639475ff14ef7ea6/configure7.jpg)  
 
 
 
