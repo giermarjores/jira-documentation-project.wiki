@@ -22,50 +22,56 @@ Before configuring, you need to understand the hierarchy:
 This relationship ensures that the right fields appear for the right work types.
 
 ### Step 2: Create a Custom Issue Type
-- Go to Jira **Settings** > **Work types**.
-- Select **Work types**.
-- Click Add Work type.
+1. Go to Jira **Settings** > **Work types**.
+2. Select **Work types**.
+3. Click Add Work type.
 
 <img width="713" height="308" alt="Add work type" src="https://github.com/user-attachments/assets/7a670aae-3fe4-45f1-b163-4730a2e94ec5" />
 
-- Enter a **Name** (e.g., “Customer Request”) and **Description**.
-- Select a **Work type scheme**.
-- Choose Standard Work Type or Sub-task.
-- Click on **Add**.
+1. Enter a **Name** (e.g., “Customer Request”) and **Description**.
+2. Select a **Work type scheme**.
+3. Choose Standard Work Type or Sub-task.
+4. Click on **Add**.
 
 <img width="452" height="364" alt="Add work type field" src="https://github.com/user-attachments/assets/abee8e1e-d7c8-4492-855e-a583d696dccc" />
 
 ### Step 3: Configure an Work Type Scheme
-- In Jira **Settings** > **Work types**, select **Work Type Schemes**.
-- Choose an existing scheme or create a new one.
-- Add your custom issue type to the scheme.
-- Associate the scheme with your project.
+1. In Jira **Settings** > **Work types**, select **Work Type Schemes**.
+2. Choose an existing scheme or create a new one.
+3. Add your custom issue type to the scheme.
+4. Associate the scheme with your project.
 
 <img width="684" height="446" alt="Add issue type scheme" src="https://github.com/user-attachments/assets/9c5ba62b-f1c1-4457-8ace-c0fb8bc98595" />
 
 
 ### Step 4: Edit Screens (Create, Edit, View)
-- Go to Jira Settings > **Work Items** > **Screens**.
-- Select an existing screen or create a new one.
-- Add or remove fields as needed.
+1. Go to Jira Settings > **Work Items** > **Screens**.
+2. Select an existing screen or create a new one.
+3. Add or remove fields as needed.
 Example: Add Customer Priority to the Create screen.
 
 <img width="701" height="392" alt="Add or remove fields" src="https://github.com/user-attachments/assets/73e30de6-14ac-4a28-a90e-35f303ac63bf" />
 
 
 ### Step 5: Configure Field Tabs
-- Go to Jira **Settings** > ****Work Items**** > **Field configurations**.
-- Select an existing field configuration or create a new one.
-- Turn the **Required** toggle switch on or off for each field, depending on your preference.
+1. Go to Jira **Settings** > ****Work Items**** > **Field configurations**.
+2. Select an existing field configuration or create a new one.
+3. Turn the **Required** toggle switch on or off for each field, depending on your preference.
 
 <img width="709" height="284" alt="Field configuration" src="https://github.com/user-attachments/assets/3518b94c-b324-4a33-b896-3396d9e185f0" />
 
 
 ### Step 6: Associate Screens with Issue Types
-Go to Screen Schemes.
-- Map each action (Create, Edit, View) to a screen.
-- Link the screen scheme to an Issue Type Screen Scheme.
-- Associate the issue type screen scheme with your project.
+In Jira **Settings** > **Work items**, select **Screen schemes**.
+1. Click Edit in the row of the Work item Operation you want to edit.
+
+<img width="704" height="329" alt="Edit Screen Scheme" src="https://github.com/user-attachments/assets/6db0d36e-32ea-44b4-bf69-8cc3905c07dd" />
+
+2. Select the screen that you want to use as default work item operation.
+
+
+<img width="464" height="185" alt="Select screen" src="https://github.com/user-attachments/assets/9415cca1-e46d-4fa0-bf1d-914288b65f9d" />
+
 
 
 ## Expected Result
