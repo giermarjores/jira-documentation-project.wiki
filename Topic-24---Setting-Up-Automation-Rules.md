@@ -35,3 +35,7 @@ Automated actions that save time and enforce processes.
 ## Related Topics
 - [[Managing Notifications]]
 - [[Transitioning Issues Through Workflow]]
+
+**Last Updated:** October 2025  
+**Reading Time:** ~6 minutes  
+**Difficulty Level:** Intermediate
