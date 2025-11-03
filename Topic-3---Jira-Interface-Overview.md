@@ -13,8 +13,6 @@ The Jira interface consists of four main areas:
 
 ## Top Navigation Bar
 
-![Jira Top Navigation]
-
 The top navigation bar provides access to global features:
 
 ### Left Side
