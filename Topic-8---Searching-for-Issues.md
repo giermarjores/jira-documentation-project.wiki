@@ -13,7 +13,10 @@ This topic outlines basic and advanced search options, including filters and JQL
 | --- | --- | --- |
 | 1 | Click the **Search bar** at the top of the screen | Available from any Jira page |
 | 2 | Type keywords or an issue key | Example: `PROJ-123`, `login bug`, `high priority` |
-| 3 | Press **Enter** | Displays matching issues in the search results |
+| 3 | Press **Enter** | Displays matching issues in the search results |  
+
+
+![quicksearch](https://github.com/giermarjores/jira-documentation-project/blob/292d7c96c0da135db9cec025c3ac458bc59e9ba9/quicksearch.jpg)
 
 ### Filter Search
 | Step | Action | Notes |
