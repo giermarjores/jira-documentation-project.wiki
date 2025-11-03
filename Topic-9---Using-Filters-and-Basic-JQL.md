@@ -85,5 +85,5 @@ Need more help? You can download the [JQL Cheat Sheet here](https://atlassianblo
 
 ---
 **Topic Type:** Task  
-**Difficulty:** Medium 
-**Estimated Time:** 2 hours
+**Difficulty:** Medium  
+**Estimated Time:** 10-15 minutes
