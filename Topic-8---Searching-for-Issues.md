@@ -23,7 +23,9 @@ This topic outlines basic and advanced search options, including filters and JQL
 | --- | --- | --- |
 | 1 | Go to **Filters** in the top navigation | Opens the filter menu |
 | 2 | Select **View All Issues** | Displays the issue navigator |
-| 3 | Use the filter panel to refine results | Filter by project, issue type, status, assignee, and more |
+| 3 | Use the filter panel to refine results | Filter by project, issue type, status, assignee, and more |  
+
+![filtersearch](https://github.com/giermarjores/jira-documentation-project/blob/5449d615f4f869c3f18afea40b02d1beb659026f/filtersearch.jpg)
 
 ---
 
