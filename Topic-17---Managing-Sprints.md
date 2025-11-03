@@ -5,7 +5,7 @@ In Jira, sprint management involves creating the sprint, defining its goal, sele
 
 ## Prerequisites
 - You’re working in a Scrum project
-- You are a scrum master or a project leader
+- You are a Scrum master or a project leader
 - You have Manage Sprints permission
 
 ## Time Estimate
@@ -74,10 +74,12 @@ Completing the sprint closes the time-box and transitions unfinished work.
 3. Jira will prompt you to move incomplete issues to:
 * The next sprint (if available)
 * The backlog
+
 4. Sprint reports are generated automatically, including:
 * **Sprint Report**: Completed vs. incomplete issues
 * **Burndown Chart**: Remaining work over time
-* **Velocity Chart**: Delivery rate across sprints
+* **Velocity Chart**: Delivery rate across sprints 
+
 Note: Incomplete issues are never deleted. Jira will ask where to move any issues not marked as “Done.” 
 You can:
 - Move them to the next sprint (if one exists)
@@ -88,8 +90,6 @@ After completing the sprint, Jira creates several reports to help you analyze pe
 - Burndown Chart: Tracks remaining work over time
 - Velocity Chart: Displays delivery trends across sprints
 
-Let me know if you'd like this formatted for a specific platform or integrated into a larger document.
-
 ## Expected Result 
 After you complete a sprint, it no longer appears in the Backlog view. However, you can still access all related data in the Reports section.
 
@@ -98,9 +98,11 @@ After you complete a sprint, it no longer appears in the Backlog view. However, 
 ## Troubleshooting
 
 **Problem:** You can't see the Create sprint button in the backlog.  
+
 **Solution:** Check that your board is using the Scrum template and that you have the Manage Sprints permission. Only Scrum boards support sprints, and only users with the correct permission can create them.
 
-**Problem:**  Incomplete issues disappeared after completing the sprint.
+**Problem:** Incomplete issues disappeared after completing the sprint.
+
 **Solution:** They haven’t been deleted—they were moved to the backlog or the next sprint. You can find them by checking the Backlog view or reviewing the Sprint Report under the Reports tab.
 
 ## Next Steps
@@ -108,9 +110,6 @@ After you complete a sprint, it no longer appears in the Backlog view. However, 
 > Hold a retrospective meeting with your team to reflect on the sprint. Use Jira reports (e.g., Sprint Report, Velocity Chart) to identify what went well, what didn’t, and what could be improved. Document action items and assign follow-up tasks directly in Jira.
 - Plan the Next Sprint
 > Review the backlog and prioritize issues for the upcoming sprint. Create a new sprint container, define a sprint goal, and begin planning based on team capacity and feedback from the retrospective.
-
-Would you like a checklist or template for running retrospectives or sprint planning sessions next?
-
 
 ## Related Topics
 * [Topic 5: Understanding Agile in Jira](#Understanding-Agile-in-Jira)
