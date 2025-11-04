@@ -36,3 +36,5 @@
 - [[Topic 29 - Workflow Functions Reference]]
 - [[Topic 30 - Troubleshooting Common Issues]]
 
+## API Documentation
+- [[API Documentation]]
